@@ -26,7 +26,8 @@ const Contact = () => {
                 <input
                   className="w-full bg-dark-200 border-dark-200 rounded-lg px-4 py-3 outline-none"
                   type="text"
-                  id="name" autoComplete="name"
+                  id="name"
+                  autoComplete="name"
                 />
               </div>
 
@@ -37,7 +38,8 @@ const Contact = () => {
                 <input
                   className="w-full bg-dark-200 border-dark-200 rounded-lg px-4 py-3 outline-none"
                   type="text"
-                  id="email" autoComplete="email"
+                  id="email"
+                  autoComplete="email"
                 />
               </div>
 
@@ -48,7 +50,8 @@ const Contact = () => {
                 <input
                   className="w-full bg-dark-200 border-dark-200 rounded-lg px-4 py-3 outline-none"
                   type="text"
-                  id="mobile" autoComplete="mobile"
+                  id="mobile"
+                  autoComplete="mobile"
                 />
               </div>
               <button
@@ -96,32 +99,19 @@ const Contact = () => {
               <h3 className="text-lg font-semibold mb-4">Follow me</h3>
               <div className="flex space-x-4">
                 <a
-                  href="#"
+                  href="https://github.com/humera2211"
                   className="w-12 h-12 rounded-full bg-dark-300 flex items-center justify-center text-white hover:bg-white hover:text-purple transition duration-300"
                 >
                   <FaGithub />
                 </a>
 
                 <a
-                  href="#"
+                  href="https://www.linkedin.com/in/humera-khan-805748221/"
                   className="w-12 h-12 rounded-full bg-dark-300 flex items-center justify-center text-white hover:bg-white hover:text-purple transition duration-300"
                 >
                   <FaLinkedin />
                 </a>
-
-                <a
-                  href="#"
-                  className="w-12 h-12 rounded-full bg-dark-300 flex items-center justify-center text-white hover:bg-white hover:text-purple transition duration-300"
-                >
-                  <FaInstagram />
-                </a>
-
-                <a
-                  href="#"
-                  className="w-12 h-12 rounded-full bg-dark-300 flex items-center justify-center text-white hover:bg-white hover:text-purple transition duration-300"
-                >
-                  <FaTwitter />
-                </a>
+                
               </div>
             </div>
           </div>

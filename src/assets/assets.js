@@ -65,7 +65,7 @@ export const projects = [
     image: FaImage,
     tech: ["React.js", "Next.js", "Node.js", "Express", "Firebase", "Clerk"],
     icons: [FaReact, FaCloud],
-    demo: "#",
+    link: "https://github.com/humera2211/ShareVault",
     code: "#",
   },
   {
@@ -75,7 +75,7 @@ export const projects = [
     image: FaImage,
     tech: ["Node.js", "React", "JWT", "Gemini API", "MongoDB"],
     icons: [FaReact, FaNodeJs, FaDatabase],
-    demo: "#",
+    link: "https://github.com/humera2211/InterviewMate-AI",
     code: "#",
   },
   {
@@ -85,7 +85,7 @@ export const projects = [
     image: FaImage,
     tech: ["React", "Node.js", "MongoDB", "Cloudinary", "JWT"],
     icons: [FaReact, FaNodeJs, FaDatabase],
-    demo: "#",
+    link: "https://github.com/humera2211/MERNPROJECT1",
     code: "#",
   },
   {
@@ -95,18 +95,9 @@ export const projects = [
     image: FaImage,
     tech: ["React", "OpenAI API", "Cloudinary", "Tailwind CSS"],
     icons: [FaRobot, FaReact, FaCloud],
-    demo: "#",
+    link: "https://github.com/humera2211/Tic_tac_toe",
     code: "#",
   },
-  // {
-  //   title: "Train food ordering System",
-  //   description: "A website to order food without pnr number.",
-  //   image: FaImage,
-  //   tech: ["tech1", "tech2", "tech3", "tech4"],
-  //   icons: [FaRobot, FaReact, FaCloud],
-  //   demo: "#",
-  //   code: "#",
-  // },
 ];
 
 
